@@ -22,4 +22,5 @@ For example:
 public:
     bin_node** add(int n) { return add(root,n); }
 ``
+
 In this example, I introduce add(int n) to the users without telling them to input the root node of the tree; therefore help them forget low level code and when I change (maybe) the parameters of the private function add(bin_node* &node, int n), the users will not be affected.
