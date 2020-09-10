@@ -1,0 +1,1 @@
+write about different function with same name, one is private, one is public.
