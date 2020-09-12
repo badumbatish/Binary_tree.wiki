@@ -32,5 +32,15 @@ I did this because:
 - I think it looks a lot better than the [geeksforgeeks version](https://www.geeksforgeeks.org/binary-search-tree-set-1-search-and-insertion/).
 ***
 
-
+## USAGE
+#include "bin_tree.h"
+```C++
+int main()
+{
+    bin_tree tr;
+    tr.add(2); // Adds 2 to the tree
+    tr.add(1); // Adds 1 to the tree
+    return 0;
+}
+``` 
 
