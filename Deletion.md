@@ -1,4 +1,4 @@
-Addition is one of the main operation that binary search tree can perform.
+Deletion is one of the main operation that binary search tree can perform.
 
 By definition, it deletes a node with a given value out of the tree. 
 
