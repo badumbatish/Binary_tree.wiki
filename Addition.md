@@ -25,7 +25,11 @@ int main()
 
 The function takes in a reference of a pointer to a node and returns a pointer to a pointer of a node.
 
-I did this because I want to modify the incoming pointer to a node without relying on an outside element and think it looks a lot better than the geeksforgeeks version.
+I did this because:
+- I want to modify the incoming pointer to a node without relying on an outside element
+- I think it looks a lot better than the geeksforgeeks version.
+
+***
 
 ```C++
 struct node* insert(struct node* node, int key) 
