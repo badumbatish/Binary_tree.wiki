@@ -29,3 +29,21 @@ I did this because:
 - I want to modify the incoming pointer to a node without relying on an outside element
 - I think it looks a lot better than the [geeksforgeeks version](https://www.geeksforgeeks.org/binary-search-tree-set-1-search-and-insertion/).
 ***
+
+## USAGE
+
+```C++
+#include <iostream>
+#include "bin_tree.h"
+int main()
+{
+    bin_tree tr;
+    tr.add(2);
+    bool hasTwo = tr.search(2);
+    If(hasTwo==true) std::cout << "Yes" << std::endl;
+    return 0;
+}
+```
+```
+True
+```
