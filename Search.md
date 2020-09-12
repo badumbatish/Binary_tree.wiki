@@ -1,4 +1,4 @@
-Addition is one of the main operation that binary search tree can perform.
+Searching is one of the main operation that binary search tree can perform.
 
 By definition, it searches for a node with a given value in the tree. 
 
