@@ -56,4 +56,4 @@ _At the time I wrote this wiki, I had already realized if I were to write anothe
 
 _It will be better to make the constructors and destructors __protected__, then derive from the class for the new library._
 
-_More flaws are discussed in RAII and raw pointers_
+_More flaws are discussed in __RAII__ and __raw pointers___
