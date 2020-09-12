@@ -55,3 +55,5 @@ class bin_node {
 _At the time I wrote this wiki, I had already realized if I were to write another library (maybe Red Black Tree) and have to use the __bin_node__ again, this approach would suck._
 
 _It will be better to make the constructors and destructors __protected__, then derive from the class for the new library._
+
+_More flaws are discussed in RAII and raw pointers_
