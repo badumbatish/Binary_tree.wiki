@@ -1,1 +1,31 @@
-testing
+Addition is one of the main operation that binary search tree can perform.
+
+By definition, it searches for a node with a given value in the tree. 
+
+Pseudo-code:
+```
+If current node is NULL, then conclude: can' find the node with given value
+If current node has the same value: found the node with given value
+If current node less than the value: search the left node
+If current node larger or equal to the value: search the right node 
+```
+Actual code: 
+```C++
+void remove(int n) { remove(root,n); } 
+
+bin_node** bin_tree::search(bin_node* &node, int n) {
+    if(node==nullptr) return nullptr;
+
+    if(node->value==n) return &node;
+    else if(n < node->value) return search(node->left,n);
+    else return search(node->right,n);
+}
+
+```
+
+The function takes in a reference of a pointer to a node and returns a pointer to a pointer of a node.
+
+I did this because:
+- I want to modify the incoming pointer to a node without relying on an outside element
+- I think it looks a lot better than the [geeksforgeeks version](https://www.geeksforgeeks.org/binary-search-tree-set-1-search-and-insertion/).
+***
