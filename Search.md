@@ -11,7 +11,7 @@ If current node larger or equal to the value: search the right node
 ```
 Actual code: 
 ```C++
-void remove(int n) { remove(root,n); } 
+bool search(int n) { return search(root,n); } 
 
 bin_node** bin_tree::search(bin_node* &node, int n) {
     if(node==nullptr) return nullptr;
