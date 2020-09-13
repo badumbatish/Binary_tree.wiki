@@ -33,6 +33,7 @@ Actual code
 if((*link)->left==nullptr && (*link)->right==nullptr) {
     delete *link;
     *link=nullptr;
+    return;
 }
 ```
 
@@ -48,7 +49,19 @@ delete the child
 ```
 Actual code
 ```C++
-
+else if(!((*link)->left) || !((*link)->right)) {
+	bin_node* temp;
+	if((*link)->left) temp=(*link)->left;
+	else temp=(*link)->right;
+	
+	((*link)->value)=(temp->value);
+	((*link)->left)=(temp->left);
+	((*link)->right)=(temp->right);
+	temp->left=nullptr;
+	temp->right=nullptr;
+	delete temp;
+	return;
+}
 ```
 ***
 
@@ -59,4 +72,13 @@ Pseudo-code:
 minimum = find_minimum_child_of(the right hand child)
 copy content of the minimum to the current node.
 recursively remove the minimum
+```
+
+Actual code:
+```C++
+else {
+    bin_node** minimum = bin_tree::min((*link)->right);
+    (*link)->value = (*minimum)->value;
+    remove((*minimum),(*minimum)->value);
+}
 ```
