@@ -18,7 +18,7 @@ Because the minimum node might have a right child, in that case, if we use __del
 
 Function:
 
-Case 1: Node to be deleted is a leaf
+__Case 1__: Node to be deleted is a leaf
 Pseudo-code:
 ```
 if(node has no children)
@@ -29,3 +29,8 @@ Actual code
 if(node->left==nullptr && node->right==nullptr)
     delete node;
 ```
+
+__Case 2__: Node to be deleted has only 1 child.
+
+
+__Case 3__ : Node to be deleted has 2 children.
