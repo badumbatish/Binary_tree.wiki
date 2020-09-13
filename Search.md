@@ -1,13 +1,16 @@
-Searching is one of the main operation that binary search tree can perform.
+```C++
+bin_node** bin_tree::search(bin_node* &node, int n)
+```
+Searching is one of the main operations that a binary search tree can perform.
 
 By definition, it searches for a node with a given value in the tree. 
 
 Pseudo-code:
 ```
-If current node is NULL, then conclude: can' find the node with given value
-If current node has the same value: found the node with given value
-If current node less than the value: search the left node
-If current node larger or equal to the value: search the right node 
+If the current node is NULL, then conclude: can' find the node with the given value
+If the current node has the same value: found the node with the given value
+If the current node less than the value: search the left node
+If the current node larger or equal to the value: search the right node 
 ```
 Actual code: 
 ```C++
@@ -46,5 +49,5 @@ int main()
 ```
 Output:
 ```
-True
+Yes
 ```
