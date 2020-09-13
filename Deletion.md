@@ -22,6 +22,7 @@ Because the minimum node might have a right child, in that case, if we use __del
 ***
 
 __Case 1__: Node to be deleted is a leaf
+
 Pseudo-code:
 ```
 if(node has no children)
@@ -29,15 +30,33 @@ if(node has no children)
 ```
 Actual code
 ```C++
-if(node->left==nullptr && node->right==nullptr)
-    delete node;
+if((*link)->left==nullptr && (*link)->right==nullptr) {
+    delete *link;
+    *link=nullptr;
+}
 ```
 
 ***
 
 __Case 2__: Node to be deleted has only 1 child.
 
+Pseudo-code:
+```
+child = only child of the current node
+copy content of child to the current node
+delete the child
+```
+Actual code
+```C++
 
+```
 ***
 
-__Case 3__ : Node to be deleted has 2 children.
+__Case 3__: Node to be deleted has 2 children.
+
+Pseudo-code:
+```
+minimum = find_minimum_child_of(the right hand child)
+copy content of the minimum to the current node.
+recursively remove the minimum
+```
