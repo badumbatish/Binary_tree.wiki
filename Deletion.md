@@ -19,7 +19,7 @@ Why recursively delete the minimum node and not just delete it using delete?
 
 Because the minimum node might have a right child, in that case, if we use __delete__ we will also unwillingly remove that right child.
 
-Function:
+***
 
 __Case 1__: Node to be deleted is a leaf
 Pseudo-code:
@@ -33,7 +33,11 @@ if(node->left==nullptr && node->right==nullptr)
     delete node;
 ```
 
+***
+
 __Case 2__: Node to be deleted has only 1 child.
 
+
+***
 
 __Case 3__ : Node to be deleted has 2 children.
