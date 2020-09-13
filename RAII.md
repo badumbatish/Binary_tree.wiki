@@ -23,7 +23,7 @@ public:
 ```
 In this case, I initialize the root node in the constructor and delete the root node in the destructor.  
 
-This helps library user not have to deal with memory management themselves.
+This helps library user not have to deal with memory management themselves and help me avoid tricky leaks.
 
 ***
 
