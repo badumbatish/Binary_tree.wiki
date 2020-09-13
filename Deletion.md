@@ -80,5 +80,6 @@ else {
     bin_node** minimum = bin_tree::min((*link)->right);
     (*link)->value = (*minimum)->value;
     remove((*minimum),(*minimum)->value);
+    return;
 }
 ```
