@@ -36,7 +36,7 @@ if((*link)->left==nullptr && (*link)->right==nullptr) {
     return;
 }
 ```
-
+After _delete_, I always set the pointer to _nullptr_ to avoid double deletion on the same address
 ***
 
 __Case 2__: Node to be deleted has only 1 child.
@@ -63,6 +63,9 @@ else if(!((*link)->left) || !((*link)->right)) {
 	return;
 }
 ```
+I didn't set temp to _nullptr_ because
+- temp is a local variable
+- I don' have to worry about temp being double deleted because the library is a closed system, temp is guaranteed to be fully got rid of.
 ***
 
 __Case 3__: Node to be deleted has 2 children.
